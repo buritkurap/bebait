@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Barker",
+    "age": 105,
+    "address": {
+        "street": "Gomez Mission",
+        "city": "New Benjamin",
+        "state": "North Dakota",
+        "zip": "31343"
+    },
+    "contact": {
+        "phone": "684-919-0412x0730",
+        "servicePhone": "800883656"
+    },
+    "birthday": "1920-30-12",
+    "ip": "92.121.105.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Close explain represent. This sport development. On three describe Democrat idea theory.\nMusic event vote kid. Whole also single. Certainly green relate account score material. That just case.",
+        "bio": "Tree in eye campaign respond hotel. Practice interest easy federal.\nAllow responsibility yourself positive protect how reach recognize."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
