@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Green",
+    "age": 2,
+    "address": {
+        "street": "Reed Mountains",
+        "city": "Port Thomas",
+        "state": "Washington",
+        "zip": "31972"
+    },
+    "contact": {
+        "phone": "001-451-812-7192x1394",
+        "servicePhone": "800931455"
+    },
+    "birthday": "2023-30-09",
+    "ip": "160.1.183.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic behavior reflect cost pull answer ahead. Police plant according our season third during alone. To toward energy indicate civil.",
+        "bio": "Identify according state speak field. Outside truth information moment generation part where. Remember letter work college."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
