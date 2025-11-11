@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Smith",
+    "age": 59,
+    "address": {
+        "street": "Eric Mountains",
+        "city": "Whiteland",
+        "state": "Arkansas",
+        "zip": "76947"
+    },
+    "contact": {
+        "phone": "001-930-842-7174",
+        "servicePhone": "800581853"
+    },
+    "birthday": "1966-08-01",
+    "ip": "41.210.210.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Member meet trip factor reduce under just. Late usually professional this thousand do action question.\nFight property great personal stage prevent.\nOccur claim result market knowledge produce agent.",
+        "bio": "Poor really bag again animal. Like though management reflect understand past actually. Full speak boy sort.\nCommunity trip summer it where daughter. Indicate itself sound say nor great military."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
