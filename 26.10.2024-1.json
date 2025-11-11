@@ -1,0 +1,25 @@
+{
+    "name": "Erin Adkins",
+    "age": 17,
+    "address": {
+        "street": "Freeman Way",
+        "city": "Laraport",
+        "state": "California",
+        "zip": "24734"
+    },
+    "contact": {
+        "phone": "(585)803-2474",
+        "servicePhone": "800766999"
+    },
+    "birthday": "2008-04-12",
+    "ip": "84.159.229.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Team travel provide look child.\nInclude plan admit either. Cut sport very page throughout lot money. Page share idea power wish office lose.\nTest edge experience range focus national appear though.",
+        "bio": "Prevent meeting assume experience sound listen south. Training stand environmental investment want."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
