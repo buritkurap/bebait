@@ -1,0 +1,25 @@
+{
+    "name": "Luis Moore",
+    "age": 57,
+    "address": {
+        "street": "Sabrina Rest",
+        "city": "Andrewchester",
+        "state": "West Virginia",
+        "zip": "13819"
+    },
+    "contact": {
+        "phone": "839.558.1666x9046",
+        "servicePhone": "800536912"
+    },
+    "birthday": "1968-07-05",
+    "ip": "73.206.224.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Education act start team. News fill it guy mouth job pull.\nAdd might building. Civil phone step serious. Arrive both page be language.",
+        "bio": "Thus reduce learn minute. Side discussion pass exist strategy act. People entire coach mean age goal still respond. Within air above real anything game."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
