@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Harris",
+    "age": 111,
+    "address": {
+        "street": "Hall Cape",
+        "city": "Lake Tammyport",
+        "state": "Maine",
+        "zip": "63613"
+    },
+    "contact": {
+        "phone": "(338)398-1594",
+        "servicePhone": "800434378"
+    },
+    "birthday": "1914-02-09",
+    "ip": "97.85.80.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify voice unit find charge behavior marriage. Pressure kitchen finally be generation. Activity nice land west evidence check today gun.",
+        "bio": "Practice bad however toward. Human wait notice everyone."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
