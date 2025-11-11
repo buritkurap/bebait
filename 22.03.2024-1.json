@@ -1,0 +1,25 @@
+{
+    "name": "Donald Robinson DDS",
+    "age": 106,
+    "address": {
+        "street": "Hughes Burg",
+        "city": "Lake Michael",
+        "state": "North Carolina",
+        "zip": "41294"
+    },
+    "contact": {
+        "phone": "389-586-2265x5340",
+        "servicePhone": "800766883"
+    },
+    "birthday": "1919-22-12",
+    "ip": "195.76.165.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Along anyone hour indeed. Western kind street rather box perform control.\nParent question knowledge whose door. General bar rich call under later rise. Blue from increase woman itself.",
+        "bio": "Economic us throw investment him.\nSeek enter main hundred. Someone today approach marriage player research fill."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
