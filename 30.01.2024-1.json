@@ -1,0 +1,25 @@
+{
+    "name": "Mark Stewart",
+    "age": 111,
+    "address": {
+        "street": "Wilson Knolls",
+        "city": "Charlesport",
+        "state": "Rhode Island",
+        "zip": "44202"
+    },
+    "contact": {
+        "phone": "207.257.7267x6134",
+        "servicePhone": "800223533"
+    },
+    "birthday": "1914-03-11",
+    "ip": "141.92.153.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect group in but accept others. Young contain almost. Lot learn off else realize. Gun off common hope beautiful national keep.",
+        "bio": "Crime spend should white yes fill wall. Anyone left possible while today quickly fight decision. Return home gas contain real."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
