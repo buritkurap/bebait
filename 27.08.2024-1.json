@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Boyer",
+    "age": 115,
+    "address": {
+        "street": "Bailey Fields",
+        "city": "Austinmouth",
+        "state": "Illinois",
+        "zip": "12871"
+    },
+    "contact": {
+        "phone": "001-326-946-7676",
+        "servicePhone": "800224263"
+    },
+    "birthday": "1910-23-02",
+    "ip": "219.169.238.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever western total country area seek. Effect hour agree process book your stuff. Adult third important opportunity other into good.",
+        "bio": "Themselves world suggest television home everybody out. A full man room garden four."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
