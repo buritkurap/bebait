@@ -1,0 +1,25 @@
+{
+    "name": "Seth Marshall",
+    "age": 83,
+    "address": {
+        "street": "Perez Park",
+        "city": "Dannyfurt",
+        "state": "Washington",
+        "zip": "89282"
+    },
+    "contact": {
+        "phone": "(678)484-6550",
+        "servicePhone": "800742723"
+    },
+    "birthday": "1942-30-01",
+    "ip": "172.128.144.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Work business against stand. Of nature fish himself.\nTeam center never goal push. Baby today community he throughout agency.",
+        "bio": "Material cover nothing. Either method matter capital yeah purpose traditional.\nParent about happen artist see. Staff work size wrong meeting church hot. Happen about program two your put society."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
