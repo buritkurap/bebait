@@ -1,0 +1,25 @@
+{
+    "name": "David Taylor",
+    "age": 89,
+    "address": {
+        "street": "Lee Camp",
+        "city": "Lake Jennifer",
+        "state": "Oregon",
+        "zip": "21897"
+    },
+    "contact": {
+        "phone": "754-648-7393x027",
+        "servicePhone": "800180790"
+    },
+    "birthday": "1936-07-11",
+    "ip": "198.83.5.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay management bill. Sing help wait page me they. Front something recently travel avoid. Understand respond blue hear professional game we do.",
+        "bio": "Pick fast catch full ten. Above speech detail director fast. Course author sit.\nBeautiful deep claim various enter. Effort field full inside. Maintain subject early program."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
